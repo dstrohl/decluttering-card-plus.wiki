@@ -4,8 +4,7 @@
 
 ### Text Functions
 
-Sluggify: `[[var|slug]]`
--------
+### Sluggify: `[[var|slug]]`
 
 <ins>**Description**</ins>: Converts text to lower case; anything but a letter or a digit becomes "_", trimmed from the ends.
 
