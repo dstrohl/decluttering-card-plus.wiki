@@ -7,7 +7,7 @@
 `|slug`
 -------
 
-**Description**: Converts text to lower case; anything but a letter or a digit becomes "_", trimmed from the ends.
+<ins>**Description**</ins>: Converts text to lower case; anything but a letter or a digit becomes "_", trimmed from the ends.
 
 **Valid Input Types**: Text (other types passed will be converted to text if possible
 
